@@ -8,5 +8,5 @@ const CONFIG_APP = {
     namaVendor: "VIVIDLENS GALLERY",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo"
+    googleApiKey: "AIzaSyB-2Gn_Hm3xyyOK3LYw4qDsefTLctn6OQM"
 };
